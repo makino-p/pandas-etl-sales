@@ -86,6 +86,7 @@ pip install numpy pandas
 
 | File | Description |
 |---|---|
+| `.git` | Generated output |
 | `raw_sales.csv` | Generated output |
 | `sales_by_category.csv` | Generated output |
 | `sales_by_month.csv` | Generated output |
@@ -98,7 +99,7 @@ pip install numpy pandas
 
 - **Lines of code**: 305
 - **Functions**: 8
-- **Output files**: 5
+- **Output files**: 6
 
 ---
 
